@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grandline Chess — Survive the Chaos. Dominate the Board.</title>
+<meta name="description" content="Grandline Chess is the gamified chess training platform that turns study into a habit. Focus mode, puzzle rush, AI-driven coaching, ranked battles, and a community of 2M+ players.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>♞</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L14 6H10L12 2Z" fill="currentColor"/>
+          <path d="M8 8H16L15 13H9L8 8Z" fill="currentColor"/>
+          <path d="M7 15H17L18 20H6L7 15Z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-name">Grandline<em>Chess</em></span>
+    </a>
+
+    <nav class="app-nav" aria-label="Product preview navigation">
+      <a href="#top" class="app-nav-item is-active" aria-current="page">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 11l9-8 9 8h-3v9h-5v-6h-2v6H6v-9H3z" fill="currentColor"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="#focus" class="app-nav-item">
+        <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>
+        <span>Focus</span>
+      </a>
+      <a href="#puzzles" class="app-nav-item">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z" fill="currentColor"/></svg>
+        <span>Puzzles</span>
+      </a>
+      <a href="#learn" class="app-nav-item">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 3l9 5-9 5-9-5 9-5zm-9 8l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <span>Learn</span>
+      </a>
+      <a href="#battle" class="app-nav-item">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 3l6 6-9 9 3 3 9-9 6 6 1-1-15-15-1 1z" fill="currentColor"/></svg>
+        <span>Battle</span>
+      </a>
+      <a href="#stats" class="app-nav-item">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 20V10h4v10H4zm6 0V4h4v16h-4zm6 0v-7h4v7h-4z" fill="currentColor"/></svg>
+        <span>Stats</span>
+      </a>
+      <a href="#community" class="app-nav-item">
+        <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="8" cy="9" r="3" fill="currentColor"/><circle cx="17" cy="9" r="3" fill="currentColor"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M11 20c0-2.6 1.9-4.8 4.4-5.3C17.4 14.3 22 15.8 22 20" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>Community</span>
+      </a>
+    </nav>
+
+    <a href="#signup" class="btn btn-primary btn-topbar">Start Training Free</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="greeting">Good evening, challenger.</p>
+        <h1>Survive the Chaos.<br>Dominate the Board.</h1>
+        <p class="hero-sub">Grandline Chess turns chess mastery into a daily habit you actually want to keep. Adaptive puzzle drills, focus-training rounds, and an AI coach that studies your blunders so you don't repeat them.</p>
+        <div class="hero-actions">
+          <a href="#signup" class="btn btn-primary btn-lg">Start Training Free</a>
+          <a href="#tiers" class="btn btn-ghost btn-lg">See Plans</a>
+        </div>
+        <ul class="hero-proof" aria-label="Player statistics">
+          <li><strong>2M+</strong> active players</li>
+          <li><strong>50M+</strong> puzzles solved</li>
+          <li><strong>4.8/5</strong> average rating</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="king-glow"></div>
+        <svg class="king-silhouette" viewBox="0 0 240 320" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="kingGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.9"/>
+              <stop offset="55%" stop-color="#12433d" stop-opacity="0.85"/>
+              <stop offset="100%" stop-color="#0d1614" stop-opacity="0.95"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#kingGrad)" d="M120 8l10 22h-8v18c22 4 38 20 38 40 0 10-4 19-11 26 18 10 31 29 34 52l7 58c2 16-10 30-26 30H96c-16 0-28-14-26-30l7-58c3-23 16-42 34-52-7-7-11-16-11-26 0-20 16-36 38-40V30h-8l10-22z"/>
+          <circle cx="120" cy="16" r="7" fill="#e0a940"/>
+        </svg>
+        <div class="floating-cta">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          PLAY NOW
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stat-row-section" aria-label="Your training snapshot">
+    <div class="section-inner stat-row">
+      <article class="card stat-card">
+        <div class="stat-card-head">
+          <h2>Rating</h2>
+          <span class="badge badge-teal">+64 this week</span>
+        </div>
+        <p class="stat-big">1,842</p>
+        <svg class="sparkline" viewBox="0 0 200 60" preserveAspectRatio="none" role="img" aria-label="Rating trending upward over the last 14 sessions">
+          <polyline points="0,50 15,46 30,48 45,38 60,40 75,30 90,34 105,24 120,28 135,18 150,20 165,12 180,14 200,6" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="0,50 15,46 30,48 45,38 60,40 75,30 90,34 105,24 120,28 135,18 150,20 165,12 180,14 200,6 200,60 0,60" fill="url(#sparkFill)" opacity="0.25"/>
+          <defs>
+            <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#2dd4bf"/>
+              <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </article>
+
+      <article class="card stat-card">
+        <div class="stat-card-head">
+          <h2>Puzzles Solved</h2>
+          <span class="badge badge-amber">Rush streak: 12</span>
+        </div>
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120" class="progress-ring" role="img" aria-label="1,204 of 1,500 weekly puzzles solved, 80 percent complete">
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#1c2a27" stroke-width="12"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="#2dd4bf" stroke-width="12" stroke-linecap="round"
+              stroke-dasharray="314.16" stroke-dashoffset="62.8" transform="rotate(-90 60 60)"/>
+            <text x="60" y="56" text-anchor="middle" class="ring-num">80%</text>
+            <text x="60" y="74" text-anchor="middle" class="ring-label">1,204/1,500</text>
+          </svg>
+        </div>
+      </article>
+
+      <article class="card stat-card">
+        <div class="stat-card-head">
+          <h2>Focus Score</h2>
+          <span class="badge badge-teal">Top 9%</span>
+        </div>
+        <p class="stat-big">4.6<span class="stat-unit">/5</span></p>
+        <div class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#e0a940" d="M12 2l3 6.5 7 .9-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L2 9.4l7-.9L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#e0a940" d="M12 2l3 6.5 7 .9-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L2 9.4l7-.9L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#e0a940" d="M12 2l3 6.5 7 .9-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L2 9.4l7-.9L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#e0a940" d="M12 2l3 6.5 7 .9-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L2 9.4l7-.9L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#e0a940" fill-opacity="0.35" d="M12 2l3 6.5 7 .9-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L2 9.4l7-.9L12 2z"/></svg>
+        </div>
+        <p class="stat-caption">Sustained concentration across your last 20 sessions, measured by move-timing consistency.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="quote-section">
+    <div class="section-inner">
+      <blockquote class="quote-card card">
+        <svg class="quote-mark" viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path fill="#e0a940" d="M7 7c-2.8 0-5 2.2-5 5 0 2.5 1.8 4.5 4.1 4.9-.3 1.6-1.3 2.6-2.6 3.1v2c3.1-.6 5.5-3 5.5-6.5V7H7zm11 0c-2.8 0-5 2.2-5 5 0 2.5 1.8 4.5 4.1 4.9-.3 1.6-1.3 2.6-2.6 3.1v2c3.1-.6 5.5-3 5.5-6.5V7h-2z"/></svg>
+        <p>"The board doesn't care how you feel. It only responds to what you calculate. Train the calculation, and the confidence follows on its own."</p>
+        <footer>— <cite>Viktor Solenko</cite>, fictional Grandmaster &amp; Grandline Chess Head of Coaching</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="challenge-section" id="focus">
+    <div class="section-inner challenge-grid">
+      <div class="card challenge-card">
+        <div class="challenge-head">
+          <h2>Daily Challenge</h2>
+          <p class="challenge-sub">Mate in 3 — White to move</p>
+        </div>
+
+        <div class="chessboard" role="img" aria-label="Chess puzzle position: mate in three, white to move" id="chessboard"></div>
+
+        <div class="challenge-meta">
+          <div class="challenge-timer">
+            <span class="timer-label">Resets in</span>
+            <span class="timer-value" id="countdown" aria-live="polite">--:--:--</span>
+          </div>
+          <div class="challenge-reward">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#e0a940" d="M12 2l3 6.5 7 .9-5.2 4.8 1.4 7-6.2-3.6-6.2 3.6 1.4-7L2 9.4l7-.9L12 2z"/></svg>
+            <span>+150 XP &amp; Chaos Chest on solve</span>
+          </div>
+        </div>
+        <a href="#signup" class="btn btn-primary btn-block">Solve Today's Puzzle</a>
+      </div>
+
+      <div class="challenge-side">
+        <h3>Why the daily challenge works</h3>
+        <ul class="feature-mini-list">
+          <li><strong>Tuned to your rating.</strong> Difficulty adapts automatically so every puzzle sits right at the edge of your ability.</li>
+          <li><strong>One puzzle, real commitment.</strong> A single high-quality position beats fifty mindless ones — that's the whole design philosophy.</li>
+          <li><strong>Streaks that matter.</strong> Miss a day and your streak freezes for 24 hours before resetting — enough forgiveness to keep you honest, not enough to let you coast.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section" id="puzzles">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow">Inside the app</p>
+        <h2>Six modes. One relentless climb.</h2>
+        <p class="section-sub">Every feature in Grandline Chess is built around a single loop: play, get precise feedback, fix the leak, come back stronger.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="card feature-card" id="focus-feature">
+          <div class="feature-icon" style="--icon-bg:#123430;">
+            <svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="8" fill="none" stroke="#2dd4bf" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="#2dd4bf"/></svg>
+          </div>
+          <h3>Focus Training</h3>
+          <p>Timed sessions that strip away distraction and score your concentration curve, not just your win rate. Learn exactly when your attention breaks down mid-game.</p>
+        </article>
+
+        <article class="card feature-card">
+          <div class="feature-icon" style="--icon-bg:#3a2a12;">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z" fill="#e0a940"/></svg>
+          </div>
+          <h3>Puzzle Rush</h3>
+          <p>Beat the clock across escalating tactical puzzles. Rush mode rewards pattern recognition speed — the same instinct that wins won games in real time trouble.</p>
+        </article>
+
+        <article class="card feature-card" id="learn">
+          <div class="feature-icon" style="--icon-bg:#123430;">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 3l9 5-9 5-9-5 9-5zm-9 8l9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#2dd4bf" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Interactive Lessons</h3>
+          <p>Bite-sized courses from openings to endgame technique, narrated step-by-step with an AI coach that pauses and quizzes you the moment attention drifts.</p>
+        </article>
+
+        <article class="card feature-card" id="battle">
+          <div class="feature-icon" style="--icon-bg:#3a2a12;">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M6 3l6 6-9 9 3 3 9-9 6 6 1-1-15-15-1 1z" fill="#e0a940"/></svg>
+          </div>
+          <h3>Ranked Battles</h3>
+          <p>Climb a seasonal ladder of nine divisions, from Pawn to Chaos Sovereign. Every match is fully rated, anti-cheat scanned, and archived for review.</p>
+        </article>
+
+        <article class="card feature-card" id="stats">
+          <div class="feature-icon" style="--icon-bg:#123430;">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 20V10h4v10H4zm6 0V4h4v16h-4zm6 0v-7h4v7h-4z" fill="#2dd4bf"/></svg>
+          </div>
+          <h3>Stats &amp; Analytics</h3>
+          <p>Every game broken down into accuracy, blunder rate, opening repertoire gaps, and time-management patterns — visualized so the fix is obvious, not just the flaw.</p>
+        </article>
+
+        <article class="card feature-card" id="community">
+          <div class="feature-icon" style="--icon-bg:#3a2a12;">
+            <svg viewBox="0 0 24 24" width="26" height="26"><circle cx="8" cy="9" r="3" fill="#e0a940"/><circle cx="17" cy="9" r="3" fill="#e0a940"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M11 20c0-2.6 1.9-4.8 4.4-5.3C17.4 14.3 22 15.8 22 20" fill="none" stroke="#e0a940" stroke-width="1.6"/></svg>
+          </div>
+          <h3>Community</h3>
+          <p>Join clan-style crews, run weekly puzzle relays, and get your games reviewed by titled players in the Grandline Chess Discord and in-app clubs.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tiers-section" id="tiers">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Pick your pace</h2>
+        <p class="section-sub">Start free. Upgrade the moment the daily grind stops being enough.</p>
+      </div>
+
+      <div class="tiers-grid">
+        <article class="card tier-card">
+          <h3>Free</h3>
+          <p class="tier-price">$0<span>/month</span></p>
+          <p class="tier-tagline">For getting your bearings on the board.</p>
+          <ul class="tier-features">
+            <li>3 daily challenge puzzles</li>
+            <li>Basic stats dashboard</li>
+            <li>5 ranked battles per day</li>
+            <li>Community clubs access</li>
+            <li>Ads between sessions</li>
+          </ul>
+          <a href="#signup" class="btn btn-ghost btn-block">Start Free</a>
+        </article>
+
+        <article class="card tier-card tier-featured">
+          <p class="tier-flag">Most popular</p>
+          <h3>Warrior</h3>
+          <p class="tier-price">$9.99<span>/month</span></p>
+          <p class="tier-tagline">For players ready to train with intent.</p>
+          <ul class="tier-features">
+            <li>Unlimited puzzle rush &amp; daily challenges</li>
+            <li>Full stats &amp; blunder analysis</li>
+            <li>Unlimited ranked battles</li>
+            <li>AI coach post-game reviews</li>
+            <li>No ads, priority matchmaking</li>
+          </ul>
+          <a href="#signup" class="btn btn-primary btn-block">Start Training Free</a>
+        </article>
+
+        <article class="card tier-card">
+          <h3>Grandmaster</h3>
+          <p class="tier-price">$19.99<span>/month</span></p>
+          <p class="tier-tagline">For serious climbers who want a coach on call.</p>
+          <ul class="tier-features">
+            <li>Everything in Warrior</li>
+            <li>Live titled-player game reviews (2/month)</li>
+            <li>Custom opening repertoire builder</li>
+            <li>Advanced focus-training analytics</li>
+            <li>Early access to new modes</li>
+          </ul>
+          <a href="#signup" class="btn btn-ghost btn-block">Go Grandmaster</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mindset-section" id="signup">
+    <div class="section-inner mindset-grid">
+      <div class="mindset-copy">
+        <p class="eyebrow">Today's mindset</p>
+        <h2>Every blunder is just data you haven't reviewed yet.</h2>
+        <p class="section-sub">Grandline Chess was built in 2021 by a small team of coaches and engineers in Lisbon who were tired of chess apps that made training feel like a chore. No fluff, no filler puzzles — just a system that gets you 200 rating points closer to who you're trying to become.</p>
+
+        <dl class="contact-list">
+          <div>
+            <dt>Support</dt>
+            <dd><a href="mailto:support@grandlinechess.example">support@grandlinechess.example</a></dd>
+          </div>
+          <div>
+            <dt>Partnerships</dt>
+            <dd><a href="mailto:partners@grandlinechess.example">partners@grandlinechess.example</a></dd>
+          </div>
+          <div>
+            <dt>HQ</dt>
+            <dd>Rua do Alecrim 82, Lisbon, Portugal</dd>
+          </div>
+          <div>
+            <dt>Founded</dt>
+            <dd>2021</dd>
+          </div>
+        </dl>
+      </div>
+
+      <form class="card signup-form" id="signup-form" novalidate>
+        <h3>Start Training Free</h3>
+        <p class="form-sub">No credit card. Cancel anytime. Takes 30 seconds.</p>
+
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Magnus Ferreira" required>
+          <span class="field-error" id="name-error" role="alert"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          <span class="field-error" id="email-error" role="alert"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="rating">Current rating (optional)</label>
+          <input type="number" id="rating" name="rating" min="0" max="3500" placeholder="e.g. 1200">
+          <span class="field-error" id="rating-error" role="alert"></span>
+        </div>
+
+        <div class="form-row form-row-checkbox">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agree to the Terms of Service and Privacy Policy</label>
+          <span class="field-error" id="terms-error" role="alert"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Create Free Account</button>
+
+        <div class="form-success" id="form-success" role="status" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#2dd4bf" d="M9 16.2l-3.5-3.6L4 14.1l5 5 11-11-1.5-1.5z"/></svg>
+          <span>You're in. Check your inbox to set your first daily target.</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-grid">
+    <div class="footer-brand">
+      <span class="brand-name">Grandline<em>Chess</em></span>
+      <p>Making chess mastery addictive, one puzzle at a time. Founded 2021, Lisbon.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#puzzles">Features</a>
+      <a href="#tiers">Pricing</a>
+      <a href="#focus">Daily Challenge</a>
+      <a href="#signup">Sign Up</a>
+      <a href="mailto:support@grandlinechess.example">Support</a>
+    </nav>
+    <p class="footer-copy">© 2026 Grandline Chess, Lda. All rights reserved. Grandline Chess is a fictional product built for demonstration purposes.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
